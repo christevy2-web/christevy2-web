@@ -1,16 +1,14 @@
 ## Hi there 👋
 
-<!--
-**christevy2-web/christevy2-web** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Mon profil
+Salut , moi c'est Alban MBANI 
+Bienvenue sur mon profil GitHub !
+# À propos de moi
+Je suis un etudiant en Master 1 BIG data, Analyse et Business Intelligence à Université Sorbonne Paris Nord
+J’apprends actuellement : Python, Git, Rstudio, 
 
-Here are some ideas to get you started:
+## Technologies- Langages : Python, R
+Outils : Git, Docker, VS Code, Execl , Power BI
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### Me contacter
+Mail : christevy2@gmail.com
