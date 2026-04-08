@@ -1,7 +1,7 @@
 ## Hi there 👋
 
 # Mon profil
-Moi c'est Alban MBANI 
+je m'appelle Alban MBANI 
 Bienvenue sur mon profil GitHub !
 # À propos de moi
 Actuellement Je suis un etudiant en Master 1 BIG data, Analyse et Business Intelligence à Université Sorbonne Paris Nord
